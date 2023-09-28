@@ -16,3 +16,9 @@ The app is separated into 4 sections.
 2. Shows the facial preview.
 C. Is devoted to the output parameters sent to connected apps
 D. handles connecting to input and output devices
+
+<ol type="a">
+  <li>Coffee</li>
+  <li>Tea</li>
+  <li>Milk</li>
+</ol>
