@@ -12,13 +12,9 @@ When booting up with the standard version it should look something like this:
 The app is separated into 4 sections.
 ![d75773cbd778838aa14afa45438fd4ff](https://github.com/PiPuProductions/VBridger-Documentation/assets/7431698/fcfe37e3-cfe2-439a-98aa-6c71cacd248b)
 
-1. Is devoted to inputs received from any form of tracking.
-2. Shows the facial preview.
-C. Is devoted to the output parameters sent to connected apps
-D. handles connecting to input and output devices
-
-<ol type="a">
-  <li>Coffee</li>
-  <li>Tea</li>
-  <li>Milk</li>
+<ol type="A">
+  <li>Is devoted to inputs received from any form of tracking.</li>
+  <li>Loads and saves files and shows the facial preview.</li>
+  <li>Is devoted to the output parameters sent to connected apps</li>
+  <li>handles connecting to input and output devices</li>
 </ol>
