@@ -1,7 +1,16 @@
+## Getting Started
 Open the app via Steam. 
 Windows Defender may ask you to allow the app to use your internet, make sure it is allowed on Public networks or it won’t be able to connect to your phone to receive tracking data.
 
 ![image](https://github.com/PiPuProductions/VBridger-Documentation/assets/132526451/cd1fd177-aa34-4d18-846c-b6c88117dcca)
 
 
+When booting up with the standard version it should look something like this:
+![53b37bcfb045146a26ded3585f9bf4a7](https://github.com/PiPuProductions/VBridger-Documentation/assets/7431698/38cde6a9-9188-406b-a61e-fbbc8ce876ca)
 
+## Standard UI
+The app is separated into 4 sections.
+![d75773cbd778838aa14afa45438fd4ff](https://github.com/PiPuProductions/VBridger-Documentation/assets/7431698/fcfe37e3-cfe2-439a-98aa-6c71cacd248b)
+
+A.
+B. 
