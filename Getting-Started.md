@@ -1,4 +1,4 @@
-## Getting Started
+# Quick Start
 Open the app via Steam. 
 Windows Defender may ask you to allow the app to use your internet, make sure it is allowed on Public networks or it won’t be able to connect to your phone to receive tracking data.
 
@@ -7,6 +7,9 @@ Windows Defender may ask you to allow the app to use your internet, make sure it
 
 When booting up with the standard version it should look something like this:
 ![53b37bcfb045146a26ded3585f9bf4a7](https://github.com/PiPuProductions/VBridger-Documentation/assets/7431698/38cde6a9-9188-406b-a61e-fbbc8ce876ca)
+If your rigger has provided you a custom settings file, click Load to bring up a menu to select it. Be aware if the Outputs parameter list on the right is empty, then a file failed to load, and you will need to load a settings file by clicking Load.
+
+###  
 
 ## Basic UI
 The app is separated into 4 sections.
