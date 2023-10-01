@@ -8,7 +8,7 @@ Windows Defender may ask you to allow the app to use your internet, make sure it
 When booting up with the standard version it should look something like this:
 ![53b37bcfb045146a26ded3585f9bf4a7](https://github.com/PiPuProductions/VBridger-Documentation/assets/7431698/38cde6a9-9188-406b-a61e-fbbc8ce876ca)
 
-## Standard UI
+## Basic UI
 The app is separated into 4 sections.
 ![d75773cbd778838aa14afa45438fd4ff](https://github.com/PiPuProductions/VBridger-Documentation/assets/7431698/fcfe37e3-cfe2-439a-98aa-6c71cacd248b)
 
@@ -18,3 +18,9 @@ The app is separated into 4 sections.
   <li>Is devoted to the output parameters sent to connected apps</li>
   <li>handles connecting to input and output devices</li>
 </ol>
+
+The Editor DLC moves things around a bit but is largely the same layout:
+![2c811a667dd7575887f46655f24576ec](https://github.com/PiPuProductions/VBridger-Documentation/assets/7431698/e21108c3-d1c4-48f8-9bd3-1fc104a60595)
+
+
+# Input Area
