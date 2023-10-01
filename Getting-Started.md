@@ -9,6 +9,25 @@ When booting up with the standard version it should look something like this:
 ![53b37bcfb045146a26ded3585f9bf4a7](https://github.com/PiPuProductions/VBridger-Documentation/assets/7431698/38cde6a9-9188-406b-a61e-fbbc8ce876ca)
 If your rigger has provided you a custom settings file, click Load to bring up a menu to select it. Be aware if the Outputs parameter list on the right is empty, then a file failed to load, and you will need to load a settings file by clicking Load.
 
+VBridger currently supports the following facial tracking methods:
+
+On Iphone we support:
+* iFacialMocap
+* FaceMotion3d
+* VtubeStudio
+
+On Android we support:
+* VtubeStudio
+* Meowface
+
+On PC with a webcam we support:
+* Mediapipe
+* Nvidia Tracking(with the Vtube Studio DLC)
+
+![8efae93cad4670fe4363c5af137f1175](https://github.com/PiPuProductions/VBridger-Documentation/assets/7431698/6e4e31f5-3698-4597-b5ea-38cad20f9f58)
+
+
+
 ###  
 
 ## Basic UI
