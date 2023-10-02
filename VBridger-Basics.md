@@ -1,10 +1,10 @@
-## Basic UI
+# UI Layout
 The app is separated into 4 sections.
 ![d75773cbd778838aa14afa45438fd4ff](https://github.com/PiPuProductions/VBridger-Documentation/assets/7431698/fcfe37e3-cfe2-439a-98aa-6c71cacd248b)
 
 <ol type="A">
   <li>Is devoted to inputs received from any form of tracking.</li>
-  <li>Loads and saves files and shows the facial preview.</li>
+  <li>Loads and saves files. In the base version Brigit is here. In the Editor this is where parameters can be edited</li>
   <li>Is devoted to the output parameters sent to connected apps</li>
   <li>handles connecting to input and output devices</li>
 </ol>
@@ -13,4 +13,4 @@ The Editor DLC moves things around a bit but is largely the same layout:
 ![2c811a667dd7575887f46655f24576ec](https://github.com/PiPuProductions/VBridger-Documentation/assets/7431698/e21108c3-d1c4-48f8-9bd3-1fc104a60595)
 
 
-# Input Area
+## A. Input Area
