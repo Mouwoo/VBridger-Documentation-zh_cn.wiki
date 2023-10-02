@@ -14,3 +14,10 @@ The Editor DLC moves things around a bit but is largely the same layout:
 
 
 ## A. Input Area
+## B. Save and Load
+![image](https://github.com/PiPuProductions/VBridger-Documentation/assets/7431698/ec0bdb65-1735-4606-8081-0906bd1a9595)
+
+## C. Output Area
+![77d5ea49ac9032cd495f9797e86733d6](https://github.com/PiPuProductions/VBridger-Documentation/assets/7431698/876273d3-0ff8-4174-a181-3679c546aea1)
+
+## D. External Connections
