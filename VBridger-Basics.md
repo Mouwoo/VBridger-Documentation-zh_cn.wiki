@@ -14,10 +14,17 @@ The Editor DLC moves things around a bit but is largely the same layout:
 
 
 ## A. Input Panel
+![26ea345dfe353adc776ddb3c5b9a2746](https://github.com/PiPuProductions/VBridger-Documentation/assets/7431698/e4eb9651-ea2d-4a60-a4bb-b43510007165)
+
+The Input Panel is separated in two parts.\
+The bottom shows the values for different input parameters. Clicking one will select it for editing it's Input Curve.\
+The top is where you can edit the Input Curve either by selecting a preset or creating your own shape. 
+
 ## B. Standard Middle Panel
 ![image](https://github.com/PiPuProductions/VBridger-Documentation/assets/7431698/ec0bdb65-1735-4606-8081-0906bd1a9595)
-Hit Save to save any changes made.
-Hit Load to load load a specific settings file.
+
+Hit Save to save any changes made.\
+Hit Load to load load a specific settings file.\
 Bridgit will move along with all input values from facial tracking. 
 
 
