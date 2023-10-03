@@ -13,11 +13,12 @@ The Editor DLC moves things around a bit but is largely the same layout:
 ![2c811a667dd7575887f46655f24576ec](https://github.com/PiPuProductions/VBridger-Documentation/assets/7431698/e21108c3-d1c4-48f8-9bd3-1fc104a60595)
 
 
-## A. Input Area
-## B. Save and Load
+## A. Input Panel
+## B. Standard Middle Panel
 ![image](https://github.com/PiPuProductions/VBridger-Documentation/assets/7431698/ec0bdb65-1735-4606-8081-0906bd1a9595)
+Click load
 
-## C. Output Area
+## C. Output Panel
 ![77d5ea49ac9032cd495f9797e86733d6](https://github.com/PiPuProductions/VBridger-Documentation/assets/7431698/876273d3-0ff8-4174-a181-3679c546aea1)
 
-## D. External Connections
+## D. External Connections Panel
