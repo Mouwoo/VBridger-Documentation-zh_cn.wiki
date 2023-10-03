@@ -16,7 +16,10 @@ The Editor DLC moves things around a bit but is largely the same layout:
 ## A. Input Panel
 ## B. Standard Middle Panel
 ![image](https://github.com/PiPuProductions/VBridger-Documentation/assets/7431698/ec0bdb65-1735-4606-8081-0906bd1a9595)
-Click load
+Hit Save to save any changes made.
+Hit Load to load load a specific settings file.
+Bridgit will move along with all input values from facial tracking. 
+
 
 ## C. Output Panel
 ![77d5ea49ac9032cd495f9797e86733d6](https://github.com/PiPuProductions/VBridger-Documentation/assets/7431698/876273d3-0ff8-4174-a181-3679c546aea1)
