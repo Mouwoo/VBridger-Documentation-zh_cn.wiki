@@ -56,11 +56,12 @@ The Hold Time is a minimum period of time that the parameter will stay after bei
 The Threshold is a offset from the Trigger that it will drop back down
 
 It is important to know that unless specified otherwise, the minimum and maximum of the parameters range have implied steps at their respective values.\
--In the example above, assume the parameter has a range of 0 to 1. 
-When the parameter value is below 0.3, the outputted value remains at 0.\
-Once the parameter rises to 0.3, the output becomes 0.4.\ 
-It has no minimum hold time so it can immediately rise or fall.
-The Threshold for it is 0.1, therefore if the parameter were to fall below 0.3 by 0.1, it would move down to the next step, 0 in this case.\
-If instead it were to rise to 0.6, the output value instead becomes 1.\
-It has a hold Time of 100 ms and cannot change during that period of time.\
-Once that time is passed, it can once again move down when the threshold is met.
+**In the example above, assume the parameter has a range of 0 to 1.**\
+The Trigger of the first Step above is 0.3. When the parameter value is below 0.3, the outputted value remains at 0.\
+Once the parameter rises to 0.3, the output becomes the Target value, in this case 0.4.\
+It has no minimum hold time so it can immediately rise or fall as the parameter changes.
+The Threshold for the first Step is 0.1, therefore if the parameter were to fall below 0.3 by 0.1, it would move back down to the next step, 0 in this case.\
+If instead it were to rise to the Trigger of the next Step, 0.6, the output value instead becomes, the second Step's Target, 1.\
+The second Step has a hold Time of 100 ms and cannot change during this period of time.\
+In this example, the second Step hits the maximum value of the range, 1, so cannot go any further up.
+But it may move down after it's Threshold is hit, once the hold time is passed.
