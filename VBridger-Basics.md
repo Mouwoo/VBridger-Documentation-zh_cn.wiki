@@ -34,9 +34,9 @@ Bridgit will move along with all input values from facial tracking.
 The upper part shows a list of all output parameters in the loaded VBridger file. Click to select one.\ 
 The lower part  provides modifiers and the curve for the selected parameter.\
 Delay staggers the parameter by a certain number of miliseconds.\
-Smoothing is a basic Lerp smoothing between the current and new value.\
+Smoothing is a basic Lerp smoothing between the current and new value.
 
-Steps are for creating stepped parameters. Please see here. 
+Steps are for creating stepped parameters. Please see [here](#Steps).
 
 ![810f6b7a0e9c72d2b35e1ae6b1b4024d](https://github.com/PiPuProductions/VBridger-Documentation/assets/7431698/09912eb2-df2b-4ac2-b96c-b5c1966c67c7)
 When a modifier is is enabled, the parameter list displays an icon associated with that modifier.
