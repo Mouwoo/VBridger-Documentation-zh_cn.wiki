@@ -46,3 +46,21 @@ When a modifier is is enabled, the parameter list displays an icon associated wi
 ## D. External Connections Panel
 
 ## Steps
+![image](https://github.com/PiPuProductions/VBridger-Documentation/assets/7431698/7fe026cc-b40d-48e0-8f4b-2ff625c65c9a)
+
+Steps lock a parameter to a specific value, at a specific trigger for a minimum hold time.
+
+The Trigger is the value of the parameter at which the step triggers.\
+The Target is the outputted value that the parameter becomes when triggered.\
+The Hold Time is a minimum period of time that the parameter will stay after being triggered.\
+The Threshold is a offset from the Trigger that it will drop back down
+
+It is important to know that unless specified otherwise, the minimum and maximum of the parameters range have implied steps at their respective values.\
+-In the example above, assume the parameter has a range of 0 to 1. 
+When the parameter value is below 0.3, the outputted value remains at 0.\
+Once the parameter rises to 0.3, the output becomes 0.4.\ 
+It has no minimum hold time so it can immediately rise or fall.
+The Threshold for it is 0.1, therefore if the parameter were to fall below 0.3 by 0.1, it would move down to the next step, 0 in this case.\
+If instead it were to rise to 0.6, the output value instead becomes 1.\
+It has a hold Time of 100 ms and cannot change during that period of time.\
+Once that time is passed, it can once again move down when the threshold is met.
