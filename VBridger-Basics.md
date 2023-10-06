@@ -39,11 +39,19 @@ Smoothing is a basic Lerp smoothing between the current and new value.
 Steps are for creating stepped parameters. Please see [here](#Steps).
 
 ![810f6b7a0e9c72d2b35e1ae6b1b4024d](https://github.com/PiPuProductions/VBridger-Documentation/assets/7431698/09912eb2-df2b-4ac2-b96c-b5c1966c67c7)
+
 When a modifier is is enabled, the parameter list displays an icon associated with that modifier.
 
 
 
 ## D. External Connections Panel
+Connections are separated in two. 
+
+On the Left are input connections from other devices, Currently that is only phone or webcam.
+
+![image](https://github.com/PiPuProductions/VBridger-Documentation/assets/7431698/82905d45-59fc-40ce-b96a-0e6ad5317cd6)
+
+On the Right are output connections to other software. Currently we support VTube Studio, as well as anything that uses the VMC Protocol(VNyan, Warudo).
 
 ## Steps
 ![image](https://github.com/PiPuProductions/VBridger-Documentation/assets/7431698/7fe026cc-b40d-48e0-8f4b-2ff625c65c9a)
