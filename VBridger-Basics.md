@@ -22,7 +22,9 @@ The top is where you can edit the Input Curve either by selecting a preset or cr
 
 Input curves effect the data before it reaches the parameters, allowing you to tune your inputs for your face. 
 For example, parameters are created with the intended range being 0-1. Every face tracks differently, so you might not hit a full 1 value on a given input. By using curves, you can better tune VBridger to your face.
+
 ![](https://i.gyazo.com/bf4cbe761a76908bda8018e2909d60bd.gif)
+
 Here, the Funnel value is only reaching .7ish despite the actor doing their best to full Funnel their mouth. 
 We can use curves to make their .7 a full 1 by adding a key and placing it near 1,.7. This means that when the actor (or you) would normally reach .7 with base tracking, it will instead reach a full 1. **The first value is what you want the second value to be. 1 is what we want .7 to be in this case**
 The curve works live, so you are able to fine tune it's results.
