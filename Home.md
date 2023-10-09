@@ -3,7 +3,7 @@ Welcome to the VBridger Documentation Wiki!
 Find everything you need regarding how VBridger functions here.\
 For new users please check out our [Getting Started](./Getting-Started).
 
-Overview
+### Overview
 
 VBridger is a tool that transforms live ARKit/FACS data into additional formats that add to the virtual avatar experience.
 It functions as an intermediary app that allows the user to make full use of ARKit tracking data for more realistic model movements in Live2D, as well as allowing transformation of VMC data to effect Blendshapes and bone transformations using the VMC protocol, for use in 3D apps that accept it.
