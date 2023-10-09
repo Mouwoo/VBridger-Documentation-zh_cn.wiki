@@ -7,9 +7,10 @@ The Editor DLC replaces the center panel with the editor. The top left has the n
 Parameters created in VBridger allow you to modify Input data to create new Outputs. This is done through equations and logic, all the supported functions can be found in the [Supported Mathematical Functions](https://github.com/PiPuProductions/VBridger-Documentation/wiki/Editor-DLC#supported-mathematical-functions) section.
 Parameters in the Editor can be moved around by dragging the grey tab on the left of the box, and Opened by clicking the arrow.
 ***
-![2f44e66a6fa04f01159a90d7bd980521](https://github.com/PiPuProductions/VBridger-Documentation/assets/7431698/89a1dd08-19ed-4c59-a398-952e75b2acd0)
+![2f44e66a6fa04f01159a90d7bd980521](https://github.com/PiPuProductions/VBridger-Documentation/assets/7431698/89a1dd08-19ed-4c59-a398-952e75b2acd0)![](https://i.gyazo.com/7cc0f743b2c270382ea6b47d5a9c94d3.gif)
 
 Click a parameter to select it in order to edit it's output modifiers. The modifiers are explained in the [C. Output Panel](https://github.com/PiPuProductions/VBridger-Documentation/wiki/VBridger-Basics#c-output-panel) section of the [VBridger Basics](https://github.com/PiPuProductions/VBridger-Documentation/wiki/VBridger-Basics) page.
+You can expand the Modifier/Output sections by dragging on the grey bar between them.
 ***
 ![135e04f6165a6bb9a28aa76520b86a60](https://github.com/PiPuProductions/VBridger-Documentation/assets/7431698/75f03a27-1338-451b-9103-a99a9400c18f)
 
