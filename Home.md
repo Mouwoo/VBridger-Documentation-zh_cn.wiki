@@ -1,5 +1,7 @@
 Welcome to the VBridger Documentation Wiki!
 
+This page is a work in progress.
+
 Find everything you need regarding how VBridger functions here.\
 For new users please check out our [Getting Started](./Getting-Started).
 
