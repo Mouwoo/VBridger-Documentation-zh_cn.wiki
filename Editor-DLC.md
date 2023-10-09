@@ -1,4 +1,4 @@
-![2c811a667dd7575887f46655f24576ec](https://github.com/PiPuProductions/VBridger-Documentation/assets/7431698/e21108c3-d1c4-48f8-9bd3-1fc104a60595)
+![image](https://github.com/PiPuProductions/VBridger-Documentation/assets/132526451/e56de72b-bd5d-4a58-8b5d-f4153b1b7a70)
 
 The Editor DLC replaces the center panel with the editor. The top left has the name of the file being edited. 
 ## Basic Use
