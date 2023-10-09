@@ -9,7 +9,7 @@ Parameters in the Editor can be moved around by dragging the grey tab on the lef
 ***
 ![2f44e66a6fa04f01159a90d7bd980521](https://github.com/PiPuProductions/VBridger-Documentation/assets/7431698/89a1dd08-19ed-4c59-a398-952e75b2acd0)
 
-Click a parameter to select it in order to edit it's output modifiers.
+Click a parameter to select it in order to edit it's output modifiers. The modifiers are explained in the [C. Output Panel](https://github.com/PiPuProductions/VBridger-Documentation/wiki/VBridger-Basics#c-output-panel) section of the [VBridger Basics](https://github.com/PiPuProductions/VBridger-Documentation/wiki/VBridger-Basics) page.
 ***
 ![135e04f6165a6bb9a28aa76520b86a60](https://github.com/PiPuProductions/VBridger-Documentation/assets/7431698/75f03a27-1338-451b-9103-a99a9400c18f)
 
