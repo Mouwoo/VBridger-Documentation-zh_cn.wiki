@@ -29,9 +29,11 @@ You may use the search box at the top to search for any parameter names. Hit the
 The basics of entering equations is to type in the input parameters, math, operators, or numbers you want to use and click outside or hit enter. If the equation is not valid, the space will turn red. Valid Parameters will turn green, operators turn red, and functions remain as blue. see [here](#Supported-Mathematical-Functions) for more details on VBridger Math
 
 ***
+### Vector Mode
 ![vectormode](https://github.com/PiPuProductions/VBridger-Documentation/assets/7431698/aa5aae23-c10e-43da-9b60-9f495ffad985)
 
-This mode is specifically for VMC Support which requires 3D Vectors for some parameters. These parameters can still be accessed for use as Parameters as well as sent to VTS. Their format is the Parameter name plus X, Y, and Z. so if a parameter was named Body, the 3 outputs would be BodyX, BodyY, and BodyZ
+This parameter mode is specifically for VMC Support which requires 3D Vectors for some parameters. These parameters can still be accessed for use as Parameters as well as sent to VTS. Their format is the Parameter name plus X, Y, and Z. so if a parameter was named Body, the 3 outputs would be BodyX, BodyY, and BodyZ.
+Modifiers will effect all outputs created by Vector Mode parameters the same.
 
 ### Supported Mathematical Functions
 
