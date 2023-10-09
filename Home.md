@@ -1,7 +1,7 @@
 Welcome to the VBridger Documentation Wiki!
 
 Find everything you need regarding how VBridger functions here.
-
+[here](/GettingStarted)
 Overview
 
 VBridger is a tool that transforms live ARKit/FACS data into additional formats that add to the virtual avatar experience.
