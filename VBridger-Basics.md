@@ -25,7 +25,7 @@ For example, parameters are created with the intended range being 0-1. Every fac
 
 ![](https://i.gyazo.com/bf4cbe761a76908bda8018e2909d60bd.gif)
 
-Here, the Funnel value is only reaching .7ish despite the actor doing their best to full Funnel their mouth. 
+Here, the Funnel value is only reaching .7 despite the actor doing their best to full Funnel their mouth. 
 We can use curves to make their .7 a full 1 by adding a key and placing it near 1,.7. This means that when the actor (or you) would normally reach .7 with base tracking, it will instead reach a full 1. **The first value is what you want the second value to be. 1 is what we want .7 to be in this case**
 The curve works live, so you are able to fine tune it's results.
 ## B. Standard Middle Panel
