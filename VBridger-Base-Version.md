@@ -54,17 +54,20 @@ When a modifier is is enabled, the parameter list displays an icon associated wi
 
 
 
-## D. External Connections Panel
-Connections are separated in two. 
+## D. Connections
+On the lower left, you are able to manage where you receive data from. Right now this supports multiple ARKit apps from both Iphone as well as PC. 
+For iPhone there is Vtube Studio, Facemotion3D, and ifacialmocap. For webcam, you can use the NVidia face tracking plugin. You must download the NVidia webcam DLC for VTS in order to use this option. 
 
 ![8efae93cad4670fe4363c5af137f1175](https://github.com/PiPuProductions/VBridger-Documentation/assets/7431698/6e4e31f5-3698-4597-b5ea-38cad20f9f58)
 
-On the Left are input connections from other devices, Currently that is only phone or webcam.
 
+On the lower right of VBridger you'll find connection options for where to send your VBridger outputs. This currently includes Vtube Studio as well as VMC protocol. 
+VMC protocol can be sent to any app that uses Virtual Motion Capture, and as long as the names of your outputs match blendshape clips on the VRM or bone names, you'll be able to use VBridger to control your model. 
+This includes Vnyan, Warudo, OBSKUR, Vseeface, and more. If your app supports VMC, VBridger can send data to it.
 ![image](https://github.com/PiPuProductions/VBridger-Documentation/assets/7431698/6a43cdbf-f5ec-4903-8e56-b1efb26f75c4)
 ![image](https://github.com/PiPuProductions/VBridger-Documentation/assets/7431698/82905d45-59fc-40ce-b96a-0e6ad5317cd6)
 
-On the Right are output connections to other software. Currently we support VTube Studio, as well as anything that uses the VMC Protocol(VNyan, Warudo).
+
 
 ## Steps
 ![image](https://github.com/PiPuProductions/VBridger-Documentation/assets/7431698/7fe026cc-b40d-48e0-8f4b-2ff625c65c9a)
