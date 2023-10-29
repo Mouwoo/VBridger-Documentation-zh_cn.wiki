@@ -9,7 +9,7 @@ The app is separated into 4 sections.
   <li>handles connecting to input and output devices</li>
 </ol>
 
-The Editor DLC moves things around a bit but is largely the same layout:
+The Editor DLC is largely the same layout, but moves the face to the top left panel to make room for the equation editor in the middle.
 ![2c811a667dd7575887f46655f24576ec](https://github.com/PiPuProductions/VBridger-Documentation/assets/7431698/e21108c3-d1c4-48f8-9bd3-1fc104a60595)
 
 
