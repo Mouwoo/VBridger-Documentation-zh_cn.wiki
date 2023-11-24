@@ -69,7 +69,17 @@ This includes Vnyan, Warudo, OBSKUR, Vseeface, and more. If your app supports VM
 
 
 
-## Steps
+## E. Modifiers
+
+The modifiers happen in the order in which they are listed. For example, if you have both smoothing and steps enabled, the smoothing happens before the step effect takes place. 
+
+### Delay
+![image](https://github.com/PiPuProductions/VBridger-Documentation/assets/132526451/467f1424-3260-483e-be67-1d22cee28855)
+Delay is fairly simple, it delays the output by a set value (in ms). For example, a delay of 1000 would delay the output value by one second. 
+### Smoothing
+![image](https://github.com/PiPuProductions/VBridger-Documentation/assets/132526451/c96dfff5-319d-4a15-aaff-cbf287444d93)
+Smoothing helps to reduce jitter
+### Steps
 ![image](https://github.com/PiPuProductions/VBridger-Documentation/assets/7431698/7fe026cc-b40d-48e0-8f4b-2ff625c65c9a)
 
 Steps lock a parameter to a specific value, at a specific trigger for a minimum hold time.
