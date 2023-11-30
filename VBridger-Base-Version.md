@@ -79,7 +79,7 @@ Note: You must enable third party connections on the first settings page of VTub
 
 ### NVidia Tracking
 
-Note : Must have VTubeStudio NVidia DLC as well. 
+Note : Must have VTubeStudio NVidia Webcam DLC as well. (It's free!) 
 
 This tracking method works with Webcams. It is less accurate than iPhone tracking but is desktop-only. 
 
