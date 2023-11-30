@@ -55,23 +55,40 @@ When a modifier is is enabled, the parameter list displays an icon associated wi
 
 
 ## D. Connections
+
 On the lower left, you are able to manage where you receive data from. Right now this supports multiple ARKit apps from both Iphone as well as PC. 
 For iPhone there is Vtube Studio, Facemotion3D, and ifacialmocap. For webcam, you can use the NVidia face tracking plugin. You must download the NVidia webcam DLC for VTS in order to use this option. 
 
 ![8efae93cad4670fe4363c5af137f1175](https://github.com/PiPuProductions/VBridger-Documentation/assets/7431698/6e4e31f5-3698-4597-b5ea-38cad20f9f58)
-### iFacialMocap
+###iFacialMocap
 
 Pairs with the iFacialMocap app on iPhone.
+
+###FaceMotion3D
+
+Pairs with the FaceMotion3D app on iPhone.
+
+###MeowFace
+
+Pairs with MeowFace on android.
+
 ###VTubeStudio
 
 Pairs with the VTubeStudio app on iPhone. This is generally the best app on iPhone for long term performance/price and has other benefits, such as the on screen buttons to trigger expressions and animations.
 Note: You must enable third party connections on the first settings page of VTubeStudio.
 
+###NVidia Tracking
+
+Note : Must have VTubeStudio NVidia DLC as well. 
+
+This tracking method works with Webcams. It is less accurate than iPhone tracking but is desktop-only. 
 
 
-On the lower right of VBridger you'll find connection options for where to send your VBridger outputs. This currently includes Vtube Studio as well as VMC protocol. 
+On the lower right of VBridger you'll find options for where to send your VBridger outputs. This currently includes Vtube Studio as well as VMC protocol. 
 VMC protocol can be sent to any app that uses Virtual Motion Capture, and as long as the names of your outputs match blendshape clips on the VRM or bone names, you'll be able to use VBridger to control your model. 
+
 This includes Vnyan, Warudo, OBSKUR, Vseeface, and more. If your app supports VMC, VBridger can send data to it.
+
 ![image](https://github.com/PiPuProductions/VBridger-Documentation/assets/7431698/6a43cdbf-f5ec-4903-8e56-b1efb26f75c4)
 ![image](https://github.com/PiPuProductions/VBridger-Documentation/assets/7431698/82905d45-59fc-40ce-b96a-0e6ad5317cd6)
 
