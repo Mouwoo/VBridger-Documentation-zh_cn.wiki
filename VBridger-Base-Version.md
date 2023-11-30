@@ -59,6 +59,14 @@ On the lower left, you are able to manage where you receive data from. Right now
 For iPhone there is Vtube Studio, Facemotion3D, and ifacialmocap. For webcam, you can use the NVidia face tracking plugin. You must download the NVidia webcam DLC for VTS in order to use this option. 
 
 ![8efae93cad4670fe4363c5af137f1175](https://github.com/PiPuProductions/VBridger-Documentation/assets/7431698/6e4e31f5-3698-4597-b5ea-38cad20f9f58)
+### iFacialMocap
+
+Pairs with the iFacialMocap app on iPhone.
+###VTubeStudio
+
+Pairs with the VTubeStudio app on iPhone. This is generally the best app on iPhone for long term performance/price and has other benefits, such as the on screen buttons to trigger expressions and animations.
+Note: You must enable third party connections on the first settings page of VTubeStudio.
+
 
 
 On the lower right of VBridger you'll find connection options for where to send your VBridger outputs. This currently includes Vtube Studio as well as VMC protocol. 
