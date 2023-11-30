@@ -77,7 +77,7 @@ Pairs with MeowFace on android.
 Pairs with the VTubeStudio app on iPhone. This is generally the best app on iPhone for long term performance/price and has other benefits, such as the on screen buttons to trigger expressions and animations.
 Note: You must enable third party connections on the first settings page of VTubeStudio.
 
-###NVidia Tracking
+### NVidia Tracking
 
 Note : Must have VTubeStudio NVidia DLC as well. 
 
