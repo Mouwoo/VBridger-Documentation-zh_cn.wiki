@@ -74,7 +74,8 @@ Modifiers will effect all outputs created by Vector Mode parameters the same.
 + min(x,y) - returns the smaller value between x and y
 + max(x,y) - returns the larger value between x and y
 + clamp(x,l,h) - clamps x to the range of low l to high h.
-+ approx(x,y,d) - finds if x and y are approximatly within delta d of each other.
++ approx(x,y,d) - finds if x and y are approximatly within delta d of each other. returns 1 if true and 0 if false
++ lerp(x,y,t) - linear interpolation between x and y using t
 
 **Other Functions**
 + rand(x,y) - pseudo random number between the range of x and y
