@@ -79,5 +79,5 @@ Modifiers will effect all outputs created by Vector Mode parameters the same.
 **Other Functions**
 + rand(x,y) - pseudo random number between the range of x and y
 + time(i,m) - at the moment, time(i,m) is a counter that increments from 0 to max m in steps of increment i at 60fps before resetting. not an accurate time function. Subject to change.
-+ if(c,t,f) -  logical if. conditional c must be inside single quotes ''. if c is true returns t, if c is false returns f. Supports complex conditionals with && and ||\
++ if(c,t,f) -  logical if. conditional c should be inside single quotes ''. if c is true returns t, if c is false returns f. Supports complex conditionals with && and ||\ It is best to put individual conditions inside parenthesis like `((cheekPuff-0.1)>0.5)&&(mouthClose>0.8)`
 optional: if t or f are in single quotes '', they will not be processed until after the conditions are checked. subject to change.
